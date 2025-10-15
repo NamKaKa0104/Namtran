@@ -1,0 +1,204 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: Helvetica, sans-serif;
+    font-size: 16px;
+    color: #333;
+}
+.header{
+    background-image: url(.//images/head-background.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 100vh;
+}
+.celadoncity{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    border-bottom: 1px solid #d7c4c4;
+    margin-bottom: 30px;
+}
+.Hotline{
+    background-color: green;
+    padding: 10px;
+    font-size: 20px;
+    color: black;
+}
+.header-form{
+    max-width: 350px;
+    text-align: center;
+    background-color: #81AF53;
+    border: 5px solid #DCE085;
+    height: 400px;
+    margin-left: 230px;
+}
+.header-form .dangki{
+    color: white;
+    margin-left: 50px;
+    font-size: 25px;
+    margin-top: 20px;
+    max-width: 250px;
+}
+.header-form p{
+    color: white;
+    margin-bottom: 5px;
+}
+.often input[type="text"]{
+    padding-right: 90px;
+    height: 35px;
+    background-color: #81AF53;
+    border: #81AF53;
+    border-bottom: 1px solid #DCE085;
+    margin-bottom: 5px;
+}
+.often input[type="tel"]{
+    padding-right: 90px;
+    height: 35px;
+    background-color: #81AF53;
+    border: #81AF53;
+    border-bottom: 1px solid #DCE085;
+    margin-bottom: 5px;
+}
+.often input[type="email"]{
+    padding-right: 90px;
+    height: 35px;
+    background-color: #81AF53;
+    border: #81AF53;
+    border-bottom: 1px solid #DCE085;
+    margin-bottom: 5px;
+}
+.often ::placeholder{
+    color: white;
+    font-size: 15px;
+}
+.often input[type="button"]{
+    margin-top: 20px;
+    padding: 15px;
+    border-radius: 5px;
+    color: white;
+    background-color: #DCE085;
+    border: 1px solid #DCE085;
+    cursor: pointer;
+}
+.banner-matbang{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin:20px;
+}
+.matbang-dau{
+    margin-right: 50px;
+}
+.matbang-hai{
+    max-width: 500px;
+    height: 300px;
+   
+}
+.matbang-hai h2{
+    color: #81AF53;
+    margin-bottom: 20px;
+    text-align: center;
+}
+.matbang-hai p{
+    color: black;
+    font-size: 20px;
+    text-align:justify;
+}
+.banner-netdep{
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    margin: 20px;
+    margin-left: 20px;
+}
+.netdep-dau{
+    width: 500px;
+    height: 300px;
+    margin-right: 50px;
+}
+.netdep-dau h2{
+    color: #81AF53;
+    margin-bottom: 20px;
+    text-align: center;
+}
+.netdep-dau p{
+    color: black;
+    font-size: 20px;
+    width: 500px;
+    text-align: justify;
+}
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #81AF53;
+    height: 250px;
+}
+.container-mot{
+    max-width: 500px;
+    color: white;
+    margin-right: 20px;
+}
+.container-mot h2{
+    margin-bottom: 20px;
+    border-bottom: 1px solid white;
+}
+.container-mot p{
+    text-align: justify;
+}
+
+.finally{
+    background-color: #DCE085;
+    height: 250px;
+    padding-top: 20px;
+}
+.finally-form .kk{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 50px;
+}
+.finally-form .aa{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+}
+.finally h2{
+    margin-left: 250px;
+    text-align: center;
+    width: 900px;
+    color: #81AF53;
+}
+.finally-form input[type="text"]{
+    padding-right: 230px;
+    height: 35px;
+    margin-bottom: 5px;
+    border: 1px solid white;
+    margin-right: 10px;
+} 
+.finally-form input[type="tel"]{
+padding-right: 230px;
+    height: 35px;
+    margin-bottom: 5px;
+    border: 1px solid white;
+    
+}
+.finally-form input[type="email"]{
+    padding-right: 230px;
+    height: 35px;
+    margin-bottom: 5px;
+    border: 1px solid white;
+    margin-right: 10px;
+}
+.finally-form input[type="button"]{
+    height: 35px;
+    padding: 0 155px;
+    margin-top: -5px;
+    border: 1px solid #81AF53;
+    background-color: #81AF53;
+}
